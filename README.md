@@ -1,16 +1,53 @@
-# deber_03
+# Deber 03 - Flutter
 
-A new Flutter project.
+Este repositorio contiene una pequeña aplicación Flutter de ejemplo que muestra
+una lista de elementos con imagen y un botón de favorito, y una segunda pantalla
+con los elementos marcados como favoritos. El estado de favoritos se maneja con
+`Provider`.
 
-## Getting Started
+## Capturas
 
-This project is a starting point for a Flutter application.
+Este README originalmente mostraba capturas de la app. Si quieres que las
+añada al repositorio, sube las imágenes o dime y yo las incluiré en
+`docs/screenshots/`.
+## Estructura relevante
 
-A few resources to get you started if this is your first Flutter project:
+- `lib/main.dart` — entrada de la app y `BottomAppBar` con navegación entre
+  pantallas.
+- `lib/screens/home/home_screen.dart` — pantalla principal (GridView de items).
+- `lib/screens/favorite/favorite_screen.dart` — pantalla con favoritos.
+- `lib/providers/favorites_provider.dart` — Provider que gestiona favoritos.
+- `assets/images/imagen.jpg` — imagen usada para los items (declarada en
+  `pubspec.yaml`).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Cómo ejecutar
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+En Windows PowerShell, desde la raíz del proyecto:
+
+```powershell
+cd "c:\Users\andyv\Documents\Flutter\deber_03"
+flutter pub get
+flutter run
+```
+
+Nota: Si quieres generar una build para Android o iOS sigue los comandos
+normales de Flutter (`flutter build apk`, `flutter build ios`, etc.).
+
+## Dependencias
+
+La app usa la librería `provider` para manejar el estado. Está ya incluida en
+`pubspec.yaml`:
+
+```yaml
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5+1
+```
+
+## Créditos
+
+Proyecto de ejemplo preparado como ejercicio — ajusta imágenes y textos según
+necesites.
+
+
